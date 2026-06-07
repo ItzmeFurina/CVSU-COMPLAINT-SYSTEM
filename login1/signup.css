@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif; /* Mas malinis na font */
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f2f5; /* Light gray background para umangat yung white formbox */
+}
+
+.formbox {
+    width: 100%;
+    background-color: white;
+    padding: 30px;
+    max-width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08); /* Naglagay ng manipis na anino para mas visible */
+}
+
+h2 {
+    text-align: center;
+    padding-bottom: 25px;
+    color: #333;
+}
+
+/* Inayos para MAS KITA ang mga input fields */
+input[type="text"], 
+input[type="email"], 
+input[type="password"], 
+select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc; /* Nilagyan ng border para kita kung saan magta-type */
+    background-color: #fafafa; /* Very light gray para lumutang sa white box */
+    outline: 0;
+    margin-bottom: 20px;
+    font-size: 16px;
+    transition: 0.3s ease;
+}
+
+/* Effect kapag nag-click sa loob ng input */
+input:focus, select:focus {
+    border-color: #2e7d32;
+    background-color: #fff;
+}
+
+/* Ibinalik sa original mong layout ang button */
+button {
+    font-size: 15px;
+    border-radius: 3px;
+    width: 30%; /* Original width mo */
+    height: 40px; /* Original height mo */
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+/* Binago ang hover para KITA pa rin ang text (background ang mag-iiba) */
+button:hover {
+    background-color: #1b5e20; 
+}
+
+.radio-group, .checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0; /* Inayos ang spacing */
+}
+
+.radio-group label, .checkbox-group label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.radio-group input[type="radio"], .checkbox-group input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin: 0;
+    accent-color: #2e7d32; /* Ginawang green ang check/radio button para match sa theme */
+    cursor: pointer;
+}
+
+#checking {
+    padding: 15px 0 25px 0;
+    font-size: 14px;
+    color: #555;
+}
